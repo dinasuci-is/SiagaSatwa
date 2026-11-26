@@ -1,0 +1,3 @@
+# Akses langsung ke foto bukti laporan diblokir; gunakan foto-laporan.php yang terautentikasi.
+Options -Indexes
+Require all denied

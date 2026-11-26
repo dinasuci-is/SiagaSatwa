@@ -1,0 +1,15 @@
+{"ts":"2026-11-25T18:10:18+07:00","event":"login_success","ip":"127.0.0.1","uid":7,"ctx":{"uid":"7","role":"warga"}}
+{"ts":"2026-11-25T18:10:18+07:00","event":"login_success","ip":"127.0.0.1","uid":6,"ctx":{"uid":"6","role":"warga"}}
+{"ts":"2026-11-25T18:10:18+07:00","event":"login_success","ip":"127.0.0.1","uid":2,"ctx":{"uid":"2","role":"petugas"}}
+{"ts":"2026-11-25T18:10:19+07:00","event":"login_success","ip":"127.0.0.1","uid":1,"ctx":{"uid":"1","role":"admin"}}
+{"ts":"2026-11-25T18:10:34+07:00","event":"login_success","ip":"127.0.0.1","uid":7,"ctx":{"uid":"7","role":"warga"}}
+{"ts":"2026-11-25T18:10:34+07:00","event":"login_success","ip":"127.0.0.1","uid":6,"ctx":{"uid":"6","role":"warga"}}
+{"ts":"2026-11-25T18:10:35+07:00","event":"login_success","ip":"127.0.0.1","uid":2,"ctx":{"uid":"2","role":"petugas"}}
+{"ts":"2026-11-25T18:10:35+07:00","event":"report_terverifikasi","ip":"127.0.0.1","uid":2,"ctx":{"laporan_id":"16"}}
+{"ts":"2026-11-25T18:24:52+07:00","event":"login_success","ip":"::1","uid":1,"ctx":{"uid":"1","role":"admin"}}
+{"ts":"2026-11-25T18:25:15+07:00","event":"logout","ip":"::1","uid":1,"ctx":[]}
+{"ts":"2026-11-25T18:26:13+07:00","event":"login_success","ip":"::1","uid":3,"ctx":{"uid":"3","role":"warga"}}
+{"ts":"2026-11-25T18:27:15+07:00","event":"logout","ip":"::1","uid":3,"ctx":[]}
+{"ts":"2026-11-25T18:27:23+07:00","event":"login_success","ip":"::1","uid":1,"ctx":{"uid":"1","role":"admin"}}
+{"ts":"2026-11-25T18:35:50+07:00","event":"session_invalidated","ip":"::1","uid":1,"ctx":{"reason":"sig_mismatch"}}
+{"ts":"2026-11-25T18:35:58+07:00","event":"login_failed","ip":"::1","uid":null,"ctx":{"email":"admin@siagasatwa.test"}}
