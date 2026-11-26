@@ -11,13 +11,12 @@
 Warga dapat melaporkan penampakan satwa atau kerusakan akibat satwa dari tempat aman. Sistem secara otomatis menghitung skor dan tingkat risiko tiap zona, mengirimkan peringatan dini dalam aplikasi kepada warga lain di zona yang sama, serta menyediakan antrean prioritas dan pencatatan penanganan lapangan bagi petugas hingga laporan selesai.
 
 ### Tim Pengembang
-*(Isi nama masing-masing anggota sebelum dikumpulkan.)*
 
 | Anggota | Peran | Tanggung Jawab |
 |---|---|---|
-| **[Nama Anggota 1]** | Fullstack & Project Manager (PM) | Koordinasi tim dan manajemen proyek; integrasi alur pelaporan warga, statistik & monitoring, serta manajemen data master admin; pengujian alur menyeluruh dan deployment |
-| **[Nama Anggota 2]** | Frontend | Tampilan CSS responsif (`assets/css/style.css`); interaksi JavaScript (`assets/js/app.js`); peta zona SVG interaktif (legenda, filter status, tooltip); antarmuka dashboard warga, petugas, admin, dan halaman publik |
-| **[Nama Anggota 3]** | Backend | Perancangan skema SQL dan data contoh; koneksi PDO; autentikasi, session, dan RBAC; logika skor risiko zona dan notifikasi otomatis; alur verifikasi & penanganan petugas; keamanan (CSRF, prepared statement, rate limiting, validasi & re-encoding unggahan, endpoint `foto-laporan.php`, CSP, audit log) |
+| **Dina Suci Inayatus Saniah (H1D025029)** | Fullstack & Project Manager (PM) | Koordinasi tim dan manajemen proyek; integrasi alur pelaporan warga, statistik & monitoring, serta manajemen data master admin; pengujian alur menyeluruh dan deployment |
+| **Yasmin Septia Bintang (H1D025025)** | Frontend | Tampilan CSS responsif (`assets/css/style.css`); interaksi JavaScript (`assets/js/app.js`); peta zona SVG interaktif (legenda, filter status, tooltip); antarmuka dashboard warga, petugas, admin, dan halaman publik |
+| **Ade Kurniawan (H1D025041)** | Backend | Perancangan skema SQL dan data contoh; koneksi PDO; autentikasi, session, dan RBAC; logika skor risiko zona dan notifikasi otomatis; alur verifikasi & penanganan petugas; keamanan (CSRF, prepared statement, rate limiting, validasi & re-encoding unggahan, endpoint `foto-laporan.php`, CSP, audit log) |
 
 ---
 
