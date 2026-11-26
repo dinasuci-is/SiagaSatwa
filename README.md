@@ -111,7 +111,6 @@ Skor dihitung dari akumulasi bobot satwa (`1` rendah, `2` sedang, `3` tinggi) pa
    ```text
    database/siagasatwa_db.sql
    ```
-   > **Catatan:** File SQL berisi perintah `DROP TABLE IF EXISTS` untuk membuat ulang seluruh tabel dan data contoh, sehingga jangan diimpor ke database yang sudah berisi data produksi.
 5. Periksa konfigurasi koneksi di `config/database.php`:
    ```php
    $host    = 'localhost';
@@ -119,8 +118,6 @@ Skor dihitung dari akumulasi bobot satwa (`1` rendah, `2` sedang, `3` tinggi) pa
    $user    = 'root';
    $pass    = '';
    ```
-   Sesuaikan `$user` dan `$pass` apabila MySQL lokal Anda menggunakan password.
-6. Pastikan folder `uploads/laporan/`, `uploads/satwa/`, dan `logs/` memiliki izin tulis (*write permission*) oleh Apache/PHP.
 
 ### B. Konfigurasi Tambahan untuk Deploy Publik (Hosting / VPS)
 1. Aktifkan **HTTPS (SSL/TLS)** agar cookie sesi `Secure` dan header `Strict-Transport-Security` aktif otomatis.
